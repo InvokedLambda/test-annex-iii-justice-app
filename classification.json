@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "risk_level": "high_risk",
+  "actor_roles": ["provider", "deployer"],
+  "is_gpai": false,
+  "is_systemic_risk": false,
+  "annex_iii_categories": ["justice"]
+}

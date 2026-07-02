@@ -1,0 +1,1036 @@
+{
+  "schema_version": 2,
+  "app": "annex-iii-justice-app",
+  "ruleset_sha": "612024048eaa2a7f",
+  "ruleset_version": "1.0",
+  "code_violations": [
+    {
+      "rule_id": "scanara.ai_act.authorised_representative.art_21_1.representative.representative_demonstrate_compliance.a3f3.python",
+      "obligation_id": "art_21.0",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 67,
+      "message_hash": "12716e2d"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_1.training_data.training_data_validation_data.f721.python",
+      "obligation_id": "art_10.1",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "ef935dc3"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_1.training_data.training_data_validation_data.f721.python",
+      "obligation_id": "art_10.1",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "ef935dc3"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_2.data_management.data_management_governance_practices.f0be.python",
+      "obligation_id": "art_10.2",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "4a1b7252"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_2.data_management.data_management_governance_practices.f0be.python",
+      "obligation_id": "art_10.2",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "4a1b7252"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_5_a.bias_detection.bias_detection_detection.6775.python",
+      "obligation_id": "art_10.5.a",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 66,
+      "message_hash": "a40d4248"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_5_e.bias_detection.bias_detection_detection.9ecc.python",
+      "obligation_id": "art_10.5.e",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 66,
+      "message_hash": "d9587d54"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_1.use_of_ai_system.use_of_ai_system_instructions_for_use.9015.python",
+      "obligation_id": "art_26.1",
+      "file_path": "judicial_decision_support.py",
+      "start_line": 52,
+      "message_hash": "10f5cbaf"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_2.human_oversight.human_oversight_oversight.ec6f.python",
+      "obligation_id": "art_26.2",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "568f2070"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_2.human_oversight.human_oversight_oversight.ec6f.python",
+      "obligation_id": "art_26.2",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "568f2070"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_3.deployer.deployer_human_oversight.b077.python",
+      "obligation_id": "art_26.3",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "a5011b9a"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_3.deployer.deployer_human_oversight.b077.python",
+      "obligation_id": "art_26.3",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "a5011b9a"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_4.deployer.deployer_deployer_obligations.dbd3.python",
+      "obligation_id": "art_26.4",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "125176dc"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_4.deployer.deployer_deployer_obligations.dbd3.python",
+      "obligation_id": "art_26.4",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "125176dc"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_7.use_of_ai_system.use_of_ai_system_instructions_for_use.eef8.python",
+      "obligation_id": "art_26.7",
+      "file_path": "judicial_decision_support.py",
+      "start_line": 52,
+      "message_hash": "2ee6bd2c"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_9.use_of_ai_system.use_of_ai_system_instructions_for_use.259c.python",
+      "obligation_id": "art_26.9",
+      "file_path": "judicial_decision_support.py",
+      "start_line": 52,
+      "message_hash": "03c515e6"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_29_2.affected.affected_representative.e9bf.python",
+      "obligation_id": "art_29.0",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 67,
+      "message_hash": "5a97e50e"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_1_e.impact_assessment.impact_assessment_impact.41a2.python",
+      "obligation_id": "art_27.1.e",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 66,
+      "message_hash": "7311a703"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_1_f.impact_assessment.impact_assessment_impact.c484.python",
+      "obligation_id": "art_27.1.f",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 66,
+      "message_hash": "abe65544"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_2.risk_to_rights.risk_to_rights_rights.b233.python",
+      "obligation_id": "art_27.2",
+      "file_path": "fria_for_public_body.py",
+      "start_line": 29,
+      "message_hash": "5286c61d"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_3.rights_assessment.rights_assessment_fria_report.6d95.python",
+      "obligation_id": "art_27.3",
+      "file_path": "fria_for_public_body.py",
+      "start_line": 29,
+      "message_hash": "e5fac161"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_1.human_intervention.human_intervention_intervention.0f58.python",
+      "obligation_id": "art_14.1",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "87f7c4ef"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_1.human_intervention.human_intervention_intervention.0f58.python",
+      "obligation_id": "art_14.1",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "87f7c4ef"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_2.human_intervention.human_intervention_intervention.7b0d.python",
+      "obligation_id": "art_14.2",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "a2419ff9"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_2.human_intervention.human_intervention_intervention.7b0d.python",
+      "obligation_id": "art_14.2",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "a2419ff9"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_4_e.human_intervention.human_intervention_intervention.0771.python",
+      "obligation_id": "art_14.4.e",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "77d717d1"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_4_e.human_intervention.human_intervention_intervention.0771.python",
+      "obligation_id": "art_14.4.e",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "77d717d1"
+    },
+    {
+      "rule_id": "scanara.ai_act.log.art_12_1.automatic_logging.automatic_logging_automatic.8eb4.python",
+      "obligation_id": "art_12.1",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "de53cb22"
+    },
+    {
+      "rule_id": "scanara.ai_act.log.art_12_1.automatic_logging.automatic_logging_automatic.8eb4.python",
+      "obligation_id": "art_12.1",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "de53cb22"
+    },
+    {
+      "rule_id": "scanara.ai_act.log.art_12_2_a.automatic_logging.automatic_logging_automatic.ffd5.python",
+      "obligation_id": "art_12.2.a",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "d4c825dd"
+    },
+    {
+      "rule_id": "scanara.ai_act.log.art_12_2_a.automatic_logging.automatic_logging_automatic.ffd5.python",
+      "obligation_id": "art_12.2.a",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 70,
+      "message_hash": "d4c825dd"
+    },
+    {
+      "rule_id": "scanara.ai_act.log.art_12_2_a.automatic_logging.automatic_logging_automatic.ffd5.python",
+      "obligation_id": "art_12.2.a",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "d4c825dd"
+    },
+    {
+      "rule_id": "scanara.ai_act.log.art_12_3_d.automatic_logging.automatic_logging_automatic.81ae.python",
+      "obligation_id": "art_12.3.d",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "3e1e025a"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_20_1.corrective_action.corrective_action_corrective.8006.python",
+      "obligation_id": "art_20.0",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "bba7200b"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_20_1.corrective_action.corrective_action_corrective.8006.python",
+      "obligation_id": "art_20.0",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "bba7200b"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_72_2.post_market_monitoring.post_market_monitoring_monitoring.f435.python",
+      "obligation_id": "art_72.2",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "36383752"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_72_2.post_market_monitoring.post_market_monitoring_monitoring.f435.python",
+      "obligation_id": "art_72.2",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "36383752"
+    },
+    {
+      "rule_id": "scanara.ai_act.qms.art_16_1_c.quality_management_system.quality_management_system_quality.cdde.python",
+      "obligation_id": "art_16.1.c",
+      "file_path": "judicial_decision_support.py",
+      "start_line": 52,
+      "message_hash": "b43d823d"
+    },
+    {
+      "rule_id": "scanara.ai_act.qual.art_15_5.adversarial_attacks.adversarial_attacks_adversarial.d949.python",
+      "obligation_id": "art_15.5",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "2a1d3b3d"
+    },
+    {
+      "rule_id": "scanara.ai_act.qual.art_15_5.adversarial_attacks.adversarial_attacks_adversarial.d949.python",
+      "obligation_id": "art_15.5",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "2a1d3b3d"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_1.serious_incident.serious_incident_serious.909b.python",
+      "obligation_id": "art_73.1",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "ee953c8f"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_1.serious_incident.serious_incident_serious.909b.python",
+      "obligation_id": "art_73.1",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "ee953c8f"
+    },
+    {
+      "rule_id": "scanara.ai_act.right_to_explanation.art_86_1.right_to_explanation.right_to_explanation_meaningful_explanation.6de8.python",
+      "obligation_id": "art_86.1",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "d4c292d2"
+    },
+    {
+      "rule_id": "scanara.ai_act.right_to_explanation.art_86_1.right_to_explanation.right_to_explanation_meaningful_explanation.6de8.python",
+      "obligation_id": "art_86.1",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "d4c292d2"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_2_a.risk_management_system.risk_management_system_risk_management_process.abd3.python",
+      "obligation_id": "art_9.2.a",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "4cfb9d3e"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_2_a.risk_management_system.risk_management_system_risk_management_process.abd3.python",
+      "obligation_id": "art_9.2.a",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "4cfb9d3e"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_2_c.risk_analysis.risk_analysis_analysis.ec96.python",
+      "obligation_id": "art_9.2.c",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "44eb64cd"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_2_c.risk_analysis.risk_analysis_analysis.ec96.python",
+      "obligation_id": "art_9.2.c",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "44eb64cd"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_5_b.mitigation_measures.mitigation_measures_mitigation.67ed.python",
+      "obligation_id": "art_9.5.b",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "dba20eb1"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_5_b.mitigation_measures.mitigation_measures_mitigation.67ed.python",
+      "obligation_id": "art_9.5.b",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "dba20eb1"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_5_c.risk_mgmt_system.risk_mgmt_system_risk_management_policy.a681.python",
+      "obligation_id": "art_9.5.c",
+      "file_path": "fria_for_public_body.py",
+      "start_line": 61,
+      "message_hash": "8b909efc"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_1.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.ec96.python",
+      "obligation_id": "art_50.1",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "3b0c872b"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_1.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.ec96.python",
+      "obligation_id": "art_50.1",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "3b0c872b"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_2.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.5585.python",
+      "obligation_id": "art_50.2",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "8cb72fd2"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_2.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.5585.python",
+      "obligation_id": "art_50.2",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "8cb72fd2"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_3.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.b595.python",
+      "obligation_id": "art_50.3",
+      "file_path": "case_outcome_predictor.py",
+      "start_line": 46,
+      "message_hash": "158c1bc8"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_3.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.b595.python",
+      "obligation_id": "art_50.3",
+      "file_path": "evidence_evaluation.py",
+      "start_line": 42,
+      "message_hash": "158c1bc8"
+    }
+  ],
+  "missing_patterns": [
+    {
+      "rule_id": "scanara.ai_act.classification.art_6_1.high_risk_ai.high_risk_ai_annex_iii.0be2.python",
+      "obligation_id": "art_6.1",
+      "article": 6,
+      "message_hash": "dbddb687"
+    },
+    {
+      "rule_id": "scanara.ai_act.classification.art_6_1.high_risk_ai.high_risk_ai_annex_iii.55a7.python",
+      "obligation_id": "art_6.0",
+      "article": 6,
+      "message_hash": "39e2da9f"
+    },
+    {
+      "rule_id": "scanara.ai_act.classification.art_6_1_a.high_risk_ai.high_risk_ai_annex_iii.8923.python",
+      "obligation_id": "art_6.1.a",
+      "article": 6,
+      "message_hash": "88a25150"
+    },
+    {
+      "rule_id": "scanara.ai_act.classification.art_6_1_b.high_risk_ai.high_risk_ai_annex_iii.a875.python",
+      "obligation_id": "art_6.1.b",
+      "article": 6,
+      "message_hash": "b969eb79"
+    },
+    {
+      "rule_id": "scanara.ai_act.classification.art_6_2.high_risk_ai.high_risk_ai_annex_iii.17f5.python",
+      "obligation_id": "art_6.2",
+      "article": 6,
+      "message_hash": "0cc2ff6a"
+    },
+    {
+      "rule_id": "scanara.ai_act.classification.art_6_4.high_risk_ai.high_risk_ai_annex_iii.bd6a.python",
+      "obligation_id": "art_6.4",
+      "article": 6,
+      "message_hash": "f7201418"
+    },
+    {
+      "rule_id": "scanara.ai_act.classification.art_6_6.high_risk_ai.high_risk_ai_annex_iii.479d.python",
+      "obligation_id": "art_6.6",
+      "article": 6,
+      "message_hash": "be0d19cc"
+    },
+    {
+      "rule_id": "scanara.ai_act.classification.art_6_8.high_risk_ai.high_risk_ai_annex_iii.be72.python",
+      "obligation_id": "art_6.8",
+      "article": 6,
+      "message_hash": "20fe8d8f"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_2_b.risk_management_system.risk_management_system_risk_assessment.405f.python",
+      "obligation_id": "art_9.2.b",
+      "article": 9,
+      "message_hash": "63325c1c"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_2_d.risk_management_system.risk_management_system_risk_management_process.888c.python",
+      "obligation_id": "art_9.2.d",
+      "article": 9,
+      "message_hash": "b7e20f5c"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_3.risk_management_system.risk_management_system_risk_assessment.466b.python",
+      "obligation_id": "art_9.3",
+      "article": 9,
+      "message_hash": "f380167f"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_5.risk_management_system.risk_management_system_risk_assessment.b224.python",
+      "obligation_id": "art_9.5",
+      "article": 9,
+      "message_hash": "74163c2e"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_6.risk_management_system.risk_management_system_risk_assessment.10bf.python",
+      "obligation_id": "art_9.6",
+      "article": 9,
+      "message_hash": "5b54da4e"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_7.risk_mgmt_system.risk_mgmt_system_risk_management_policy.2935.python",
+      "obligation_id": "art_9.7",
+      "article": 9,
+      "message_hash": "058398ba"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_8.risk_management_system.risk_management_system_risk_management_process.1a92.python",
+      "obligation_id": "art_9.8",
+      "article": 9,
+      "message_hash": "2932b56c"
+    },
+    {
+      "rule_id": "scanara.ai_act.risk.art_9_9.risk_management_system.risk_management_system_risk_management_process.8f12.python",
+      "obligation_id": "art_9.9",
+      "article": 9,
+      "message_hash": "e13bf160"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_2_a.governance_practices.governance_practices_governance.5c46.python",
+      "obligation_id": "art_10.2.a",
+      "article": 10,
+      "message_hash": "ee543a02"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_2_c.data_preparation.data_preparation_preparation.a346.python",
+      "obligation_id": "art_10.2.c",
+      "article": 10,
+      "message_hash": "8dd2073e"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_2_f.governance_practices.governance_practices_governance.4a88.python",
+      "obligation_id": "art_10.2.f",
+      "article": 10,
+      "message_hash": "f14eb723"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_3.training_data.training_data_validation_data.4a78.python",
+      "obligation_id": "art_10.3",
+      "article": 10,
+      "message_hash": "7ce3f543"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_4.data_sets.data_sets_dataset_quality.65f7.python",
+      "obligation_id": "art_10.4",
+      "article": 10,
+      "message_hash": "e1cda24f"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_5_b.data_processing.data_processing_personal_data.fa24.python",
+      "obligation_id": "art_10.5.b",
+      "article": 10,
+      "message_hash": "c331c1cd"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_10_5_c.data_processing.data_processing_personal_data.1a05.python",
+      "obligation_id": "art_10.5.c",
+      "article": 10,
+      "message_hash": "eae61e23"
+    },
+    {
+      "rule_id": "scanara.ai_act.log.art_12_3_a.automatic_logging.automatic_logging_automatic.96f8.python",
+      "obligation_id": "art_12.3.a",
+      "article": 12,
+      "message_hash": "9eb53325"
+    },
+    {
+      "rule_id": "scanara.ai_act.log.art_12_3_b.automatic_logging.automatic_logging_automatic.3ed0.python",
+      "obligation_id": "art_12.3.b",
+      "article": 12,
+      "message_hash": "1a51a308"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_3.intervention.intervention_approval.37d3.python",
+      "obligation_id": "art_14.3",
+      "article": 14,
+      "message_hash": "43303b18"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_3_a.oversight_mechanism.oversight_mechanism_oversight.9229.python",
+      "obligation_id": "art_14.3.a",
+      "article": 14,
+      "message_hash": "9b8b5029"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_4_a.human_intervention.human_intervention_intervention.5b34.python",
+      "obligation_id": "art_14.4.a",
+      "article": 14,
+      "message_hash": "4bc0907e"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_4_b.human_intervention.human_intervention_intervention.da4d.python",
+      "obligation_id": "art_14.4.b",
+      "article": 14,
+      "message_hash": "48ec287c"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_4_d.human_intervention.human_intervention_intervention.72d4.python",
+      "obligation_id": "art_14.4.d",
+      "article": 14,
+      "message_hash": "9cf6e33b"
+    },
+    {
+      "rule_id": "scanara.ai_act.human.art_14_5.intervention.intervention_approval.3f39.python",
+      "obligation_id": "art_14.5",
+      "article": 14,
+      "message_hash": "c0569b0f"
+    },
+    {
+      "rule_id": "scanara.ai_act.qms.art_16_1.quality_management_system.quality_management_system_conformity_assessment_procedure.f918.python",
+      "obligation_id": "art_16.1",
+      "article": 16,
+      "message_hash": "bddbf9fd"
+    },
+    {
+      "rule_id": "scanara.ai_act.qms.art_16_1_a.quality_management_system.quality_management_system_conformity_assessment_procedure.7de0.python",
+      "obligation_id": "art_16.1.a",
+      "article": 16,
+      "message_hash": "3781199d"
+    },
+    {
+      "rule_id": "scanara.ai_act.qms.art_16_1_b.quality_management_system.quality_management_system_conformity_assessment_procedure.cb27.python",
+      "obligation_id": "art_16.1.b",
+      "article": 16,
+      "message_hash": "1b512c60"
+    },
+    {
+      "rule_id": "scanara.ai_act.qms.art_16_1_f.conformity_assessment.conformity_assessment_quality_management_system.16f1.python",
+      "obligation_id": "art_16.1.f",
+      "article": 16,
+      "message_hash": "12471553"
+    },
+    {
+      "rule_id": "scanara.ai_act.qms.art_16_1_g.conformity_assessment.conformity_assessment_quality_management_system.5b84.python",
+      "obligation_id": "art_16.1.g",
+      "article": 16,
+      "message_hash": "b5557aed"
+    },
+    {
+      "rule_id": "scanara.ai_act.qms.art_16_1_k.conformity_assessment.conformity_assessment_quality_management_system.0439.python",
+      "obligation_id": "art_16.1.k",
+      "article": 16,
+      "message_hash": "545cd380"
+    },
+    {
+      "rule_id": "scanara.ai_act.record_keeping.art_18_1_a.provider_records.provider_records_documentation_retention.e0c3.python",
+      "obligation_id": "art_18.0",
+      "article": 18,
+      "message_hash": "2a0acded"
+    },
+    {
+      "rule_id": "scanara.ai_act.logs.art_19_1.automatically_generated_logs.automatically_generated_logs_automatically.9c12.python",
+      "obligation_id": "art_19.1",
+      "article": 19,
+      "message_hash": "e6d4dc03"
+    },
+    {
+      "rule_id": "scanara.ai_act.authorised_representative.art_21_1.representative.representative_demonstrate_compliance.a3f3.python",
+      "obligation_id": "art_21.0",
+      "article": 21,
+      "message_hash": "71edbac9"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_11.risk_assessment.risk_assessment_deployer_check.c907.python",
+      "obligation_id": "art_26.11",
+      "article": 26,
+      "message_hash": "21d935b6"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_7.deployer_check.deployer_check_user_manual.8194.python",
+      "obligation_id": "art_26.7",
+      "article": 26,
+      "message_hash": "fafae458"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_26_8.deployer_obligations.deployer_obligations_deployer.86b4.python",
+      "obligation_id": "art_26.8",
+      "article": 26,
+      "message_hash": "dde63698"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_1.fundamental_rights_impact_assessment.fundamental_rights_impact_assessment_fundamental.c652.python",
+      "obligation_id": "art_27.1",
+      "article": 27,
+      "message_hash": "c5129289"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_1_a.fundamental_rights_impact_assessment.fundamental_rights_impact_assessment_fundamental.8504.python",
+      "obligation_id": "art_27.1.a",
+      "article": 27,
+      "message_hash": "3ebe371b"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_1_c.impact_assessment.impact_assessment_impact.a5a4.python",
+      "obligation_id": "art_27.1.c",
+      "article": 27,
+      "message_hash": "9b114203"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_1_d.fundamental_rights_impact_assessment.fundamental_rights_impact_assessment_fundamental.a87c.python",
+      "obligation_id": "art_27.1.d",
+      "article": 27,
+      "message_hash": "01bb7261"
+    },
+    {
+      "rule_id": "scanara.ai_act.doc.art_27_3.impact_assessment.impact_assessment_impact.d4f6.python",
+      "obligation_id": "art_27.3",
+      "article": 27,
+      "message_hash": "540a5e70"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_28_1.notification_procedure.notification_procedure_decision_notification.86f4.python",
+      "obligation_id": "art_28.0",
+      "article": 28,
+      "message_hash": "5673e751"
+    },
+    {
+      "rule_id": "scanara.ai_act.deployer.art_29_1.worker_notification.worker_notification_worker.7dc8.python",
+      "obligation_id": "art_29.0",
+      "article": 29,
+      "message_hash": "94247a3c"
+    },
+    {
+      "rule_id": "scanara.ai_act.notification.art_30_1.notifying_authority.notifying_authority_notifying.a0ed.python",
+      "obligation_id": "art_30.0",
+      "article": 30,
+      "message_hash": "36da36fe"
+    },
+    {
+      "rule_id": "scanara.ai_act.ce_marking.art_48_1.ce_marking.ce_marking_ce_mark.ea34.python",
+      "obligation_id": "art_48.0",
+      "article": 48,
+      "message_hash": "ad15ca54"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_4.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.c15e.python",
+      "obligation_id": "art_50.4",
+      "article": 50,
+      "message_hash": "dbf928ad"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_5.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.6e7f.python",
+      "obligation_id": "art_50.5",
+      "article": 50,
+      "message_hash": "3498b7ef"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_6.transparency_notice.transparency_notice_transparency.8d13.python",
+      "obligation_id": "art_50.6",
+      "article": 50,
+      "message_hash": "d4afd002"
+    },
+    {
+      "rule_id": "scanara.ai_act.transp.art_50_7.artificial_intelligence_disclosure.artificial_intelligence_disclosure_transparency_notice.3873.python",
+      "obligation_id": "art_50.7",
+      "article": 50,
+      "message_hash": "59d7f3f0"
+    },
+    {
+      "rule_id": "scanara.ai_act.testing.art_60_1.real_world_testing.real_world_testing_testing.da46.python",
+      "obligation_id": "art_60.0",
+      "article": 60,
+      "message_hash": "54fe4cbb"
+    },
+    {
+      "rule_id": "scanara.ai_act.testing.art_61_1_a.consent.consent_informed_consent.e125.python",
+      "obligation_id": "art_61.0",
+      "article": 61,
+      "message_hash": "4949d781"
+    },
+    {
+      "rule_id": "scanara.ai_act.testing.art_63_1.real_world_testing.real_world_testing_testing_consent.272f.python",
+      "obligation_id": "art_63.0",
+      "article": 63,
+      "message_hash": "b312bb30"
+    },
+    {
+      "rule_id": "scanara.ai_act.register.art_71_1.eu_database.eu_database_eu_ai_database.fc9b.python",
+      "obligation_id": "art_71.0",
+      "article": 71,
+      "message_hash": "dee556af"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_72_1.post_market_monitoring.post_market_monitoring_monitoring.f12e.python",
+      "obligation_id": "art_72.1",
+      "article": 72,
+      "message_hash": "30954a72"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_72_3.post_market_monitoring.post_market_monitoring_monitoring.3401.python",
+      "obligation_id": "art_72.3",
+      "article": 72,
+      "message_hash": "1986a122"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_10.serious_incident.serious_incident_serious.8d9a.python",
+      "obligation_id": "art_73.10",
+      "article": 73,
+      "message_hash": "ad2ea899"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_2.serious_incident.serious_incident_serious.c989.python",
+      "obligation_id": "art_73.2",
+      "article": 73,
+      "message_hash": "bd843197"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_3.serious_incident.serious_incident_serious.0448.python",
+      "obligation_id": "art_73.3",
+      "article": 73,
+      "message_hash": "10acf140"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_4.serious_incident.serious_incident_serious.ed32.python",
+      "obligation_id": "art_73.4",
+      "article": 73,
+      "message_hash": "a6867a9b"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_5.incident_reporting.incident_reporting_incident.f6b9.python",
+      "obligation_id": "art_73.5",
+      "article": 73,
+      "message_hash": "82e486d3"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_6.serious_incident.serious_incident_serious.fbea.python",
+      "obligation_id": "art_73.6",
+      "article": 73,
+      "message_hash": "9bfdc8ef"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_7.serious_incident.serious_incident_serious.db50.python",
+      "obligation_id": "art_73.7",
+      "article": 73,
+      "message_hash": "f27e6ea3"
+    },
+    {
+      "rule_id": "scanara.ai_act.reporting.art_73_8.reporting_serious_incident.reporting_serious_incident_incident_notification.895e.python",
+      "obligation_id": "art_73.8",
+      "article": 73,
+      "message_hash": "65e5e582"
+    },
+    {
+      "rule_id": "scanara.ai_act.market_surveillance.art_74_1_a.market_surveillance.market_surveillance_market_surveillance_authority.43ac.python",
+      "obligation_id": "art_74.0",
+      "article": 74,
+      "message_hash": "8b9098a8"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_78_1_a.confidentiality.confidentiality_trade_secrets.d80e.python",
+      "obligation_id": "art_78.0",
+      "article": 78,
+      "message_hash": "7aa269fd"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_79_1.non_compliance.non_compliance_enforcement_action.614a.python",
+      "obligation_id": "art_79.0",
+      "article": 79,
+      "message_hash": "a9ba0b15"
+    },
+    {
+      "rule_id": "scanara.ai_act.penalties.art_82_1.administrative.administrative_penalties.1f91.python",
+      "obligation_id": "art_82.0",
+      "article": 82,
+      "message_hash": "3e930f1e"
+    },
+    {
+      "rule_id": "scanara.ai_act.data.art_83_1_a.real_world_data.real_world_data_production_data.9e6b.python",
+      "obligation_id": "art_83.0",
+      "article": 83,
+      "message_hash": "84cd8250"
+    },
+    {
+      "rule_id": "scanara.ai_act.right_to_explanation.art_86_2.effects.effects_national_authority.941b.python",
+      "obligation_id": "art_86.2",
+      "article": 86,
+      "message_hash": "b416dfdc"
+    },
+    {
+      "rule_id": "scanara.ai_act.right_to_explanation.art_86_3.right_to_explanation.right_to_explanation.c828.python",
+      "obligation_id": "art_86.3",
+      "article": 86,
+      "message_hash": "0b772611"
+    },
+    {
+      "rule_id": "scanara.ai_act.rights.art_89_1.complaint.complaint.acf2.python",
+      "obligation_id": "art_89.0",
+      "article": 89,
+      "message_hash": "3eac8003"
+    },
+    {
+      "rule_id": "scanara.ai_act.rights.art_90_1_a.whistleblower_protection.whistleblower_protection_anonymous_reporting.c652.python",
+      "obligation_id": "art_90.0",
+      "article": 90,
+      "message_hash": "7f67cd92"
+    },
+    {
+      "rule_id": "scanara.ai_act.penalties.art_91_1.administrative.administrative_institutions.6977.python",
+      "obligation_id": "art_91.0",
+      "article": 91,
+      "message_hash": "a3351345"
+    },
+    {
+      "rule_id": "scanara.ai_act.eval.art_111_1.evaluation_of_regulation.evaluation_of_regulation_regulation_impact_assessment.f59d.python",
+      "obligation_id": "art_111.0",
+      "article": 111,
+      "message_hash": "c10bdded"
+    },
+    {
+      "rule_id": "scanara.ai_act.monitor.art_112_1.periodic_monitoring.periodic_monitoring_post_market_surveillance.c2a6.python",
+      "obligation_id": "art_112.0",
+      "article": 112,
+      "message_hash": "34e9ded7"
+    }
+  ],
+  "doc_findings": [
+    {
+      "id": "CLASSIFICATION_ASSESSMENT_INCOMPLETE",
+      "article": 6,
+      "category": "classification",
+      "document_path": "classification.json",
+      "message_hash": "e391d68f"
+    },
+    {
+      "id": "DOCUMENT_WRONG_LOCATION",
+      "article": 6,
+      "category": "document_hygiene",
+      "document_path": "classification.json",
+      "message_hash": "b5e8257d"
+    },
+    {
+      "id": "DATA_GOV_MISSING",
+      "article": 10,
+      "category": "data_governance",
+      "document_path": "",
+      "message_hash": "dec9d677"
+    },
+    {
+      "id": "TECH_DOC_MISSING",
+      "article": 11,
+      "category": "technical_documentation",
+      "document_path": "",
+      "message_hash": "6fabb581"
+    },
+    {
+      "id": "LOGGING_DOC_MISSING",
+      "article": 12,
+      "category": "logging",
+      "document_path": "",
+      "message_hash": "d3eac36c"
+    },
+    {
+      "id": "INSTRUCTIONS_FOR_USE_MISSING",
+      "article": 13,
+      "category": "transparency",
+      "document_path": "",
+      "message_hash": "e4be87b8"
+    },
+    {
+      "id": "HUMAN_OVERSIGHT_DOC_MISSING",
+      "article": 14,
+      "category": "human_oversight",
+      "document_path": "",
+      "message_hash": "edbbc2ab"
+    },
+    {
+      "id": "ACCURACY_ROBUSTNESS_DOC_MISSING",
+      "article": 15,
+      "category": "accuracy_robustness",
+      "document_path": "",
+      "message_hash": "bb39c156"
+    },
+    {
+      "id": "QMS_MISSING",
+      "article": 16,
+      "category": "quality_management",
+      "document_path": "",
+      "message_hash": "0dc79808"
+    },
+    {
+      "id": "DOCUMENTATION_RETENTION_MISSING",
+      "article": 18,
+      "category": "conformity_assessment",
+      "document_path": "",
+      "message_hash": "e463d6f1"
+    },
+    {
+      "id": "INCIDENT_REPORTING_DOC_MISSING",
+      "article": 20,
+      "category": "incident_reporting",
+      "document_path": "",
+      "message_hash": "ef101e56"
+    },
+    {
+      "id": "FRIA_MISSING",
+      "article": 27,
+      "category": "fundamental_rights_assessment",
+      "document_path": "",
+      "message_hash": "4f5e4bf5"
+    },
+    {
+      "id": "PROVIDER_CONFORMITY_MISSING",
+      "article": 43,
+      "category": "compliance",
+      "document_path": "",
+      "message_hash": "75afdc1c"
+    },
+    {
+      "id": "EU_DECLARATION_MISSING",
+      "article": 47,
+      "category": "compliance",
+      "document_path": "",
+      "message_hash": "5ccee244"
+    },
+    {
+      "id": "CE_MARKING_INVALID",
+      "article": 48,
+      "category": "compliance",
+      "document_path": "",
+      "message_hash": "04bf878d"
+    },
+    {
+      "id": "PROVIDER_REGISTRATION_MISSING",
+      "article": 49,
+      "category": "compliance",
+      "document_path": "",
+      "message_hash": "910ce61f"
+    },
+    {
+      "id": "TRANSPARENCY_DOC_MISSING",
+      "article": 50,
+      "category": "transparency",
+      "document_path": "",
+      "message_hash": "e5daacf5"
+    },
+    {
+      "id": "PMM_MISSING",
+      "article": 72,
+      "category": "compliance",
+      "document_path": "",
+      "message_hash": "ad79ba43"
+    },
+    {
+      "id": "INCIDENT_REPORTING_PROCEDURE_MISSING",
+      "article": 73,
+      "category": "compliance",
+      "document_path": "",
+      "message_hash": "3dde0002"
+    }
+  ]
+}
