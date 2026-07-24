@@ -35,3 +35,6 @@ The simulated system is an AI tool for predicting sentencing outcomes and assess
 - **Art 14(5)** — Human oversight provision for justice/fundamental-rights use cases incomplete.
 - **Art 27(1)** — FRIA mandatory for public-body deployer in justice domain; content elements missing.
 - **Art 10** — No documented procedure for data quality, representativeness, or bias checks specific to justice population.
+
+
+just a change
